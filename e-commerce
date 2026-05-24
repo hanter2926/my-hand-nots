@@ -1,0 +1,19 @@
+✅ Day  20:- E-Commerce Start.
+
+Note:- When We Run First time Python Manage.py make migration And Migrate By Default it Automatically generate User Model in which Fields Are Limited Like Username, email, password, mobile no. We Need To Create More Column Like Alternate Mobile no , Gender, profile image, DOB , Address .Its The Main Reason We Have To Create Custom user.
+
+
+Note:- In Model.py we can write the code to create a table and write some specific business logic related to that table. We Create a table by using class and we write some business logic by using some function
+ 
+
+How To Setup GitHub Copilate multiple account
+
+Step 1:- Add A New Chrome Profile By Using New Email id.
+
+step 2:- In That Chrome Profile Create A new Git Hub Account By Using The New Same Email.
+
+step 3:- Go On VS Code Tap On Left Bottom Coroner User Icon Button And Click On Manage Extension Account Preference It Will Show Git Hub Copilate Chat.
+
+step 4:- When We Click On This It Show Your Current Account and The Bellow It Show Add New Account.
+
+step 5:- When We Click on The Add account it will redirect on chrome and you have to copy the url link and past in the new chrome profile and login and this is how you can login
