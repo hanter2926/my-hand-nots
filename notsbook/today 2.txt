@@ -1,0 +1,10 @@
+redarakt , warcharinvramantel, search, crude, multipleproject, compliteproject, student list , editing ,
+sending mail, [inventry_managemant(name,discption,create app, price,image){if olny rajistrer user cain reaat a product addit and dellite podect ande norman vidiout logine user view . product list and ()}],
+
+---------------------------------------------------------------------------------------------------------------------------
+
+Product name,price,image,discription,quantity,created at
+
+only register user can create a product edit and delete product and without login user can view the product list and edit and delete button are disable 
+
+when new user register successfully there is a welcome message should be send to the user email 

@@ -1,0 +1,38 @@
+UNIT I – Logic and Methods of Proof(___________________________)
+Mathematical Logic
+Truth Table
+Tautology / Contradiction
+CNF & DNF
+Rules of Inference
+Modus Ponens / Modus Tollens
+Proof by Contradiction
+Mathematical Induction
+UNIT II – Algebraic Structures(____________________________)
+Semigroup
+Monoid
+Group
+Subgroup
+Cyclic Group
+UNIT III – Numerical Methods(____________________________)
+Bisection Method
+Newton Raphson Method
+Interpolation
+Trapezoidal Rule
+Simpson’s Rule
+UNIT IV – Optimization Techniques(___________________________)
+Linear Programming
+Graphical Method
+Simplex Method
+Duality
+Transportation Problem
+North-West Corner Method
+Least Cost Method
+Vogel Approximation Method (VAM)
+MODI Method
+
+Ye subject mostly:
+
+Discrete Mathematics
+Numerical Analysis
+Operations Research
+ka mix hai.

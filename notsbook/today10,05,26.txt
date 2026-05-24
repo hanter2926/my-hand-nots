@@ -1,0 +1,20 @@
+search 
+coplite
+we have to remove the fillter and remove the bar search bar so we can search using name rol
+creat at colm 
+creat at email col
+what is soft the delit
+what is parmanant dellit
+make a back button
+make to anker by button make
+all function inport
+their are two type off button 1, is by using  button we cane stor sum deta 2 
+smtp and varible file,
+( colone app, reprojectery
+make maltipaluser,
+sand as email make one function, add student onle fun ,)
+test email function,
+
+
+
+

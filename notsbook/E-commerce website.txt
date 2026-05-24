@@ -1,0 +1,122 @@
+E-commerce website
+--------------------------------------------
+
+SABSE PEHLE SOCHNA
+____________________________________________
+ TYPE of web
+1. colotes
+2. Electronics
+3. Grocery
+4. Digital products
+____________________________________________
+ TYPE Features & Using To 
+1. User Register/Login
+2. Product List
+3. cart
+4. Order
+5. Payment
+6. Admin Panel
+
+--------------------------------------------
+@2. UI/UX Design
+
+look for website
+
+PAGES
+TOOLS
+
+____________________________________________
+
+Frontend Development
+
+Languages
+
+HTML
+CSS
+JAVASCRIPT
+
+--------------------------------------------
+
+Fromework
+
+Bootstrap
+Tailwind Css
+React.js(advanced)
+
+4. Backend Development
+
+Languages/Framework
+
+1.Python + Django
+2.Python + Flask
+3.Node.js + Express
+____________________________________________
+
+WORK 
+
+1. User authentication
+2. Product management
+3. Order handling
+4. Payment integration
+5. Database connection
+--------------------------------------------
+6. Authentication System
+
+Features:
+
+1.Register
+2.Login
+3.Logout
+4.Forgot Password
+5.Email Verification
+
+___________________________________________
+
+
+User Website Open
+        ↓
+Product Dekhe
+        ↓
+Login/Register
+        ↓
+Cart Me Add
+        ↓
+Checkout
+        ↓
+Payment
+        ↓
+Order Place
+        ↓
+Admin Dashboard Me Order Show
+____________________________________________
+
+Important Model Functions
+
+
+| Function             | Work                          |
+| -------------------- | ----------------------------- |
+| `save()`             | Data save karta hai           |
+| `delete()`           | Data delete karta hai         |
+| `__str__()`          | Object ka name show karta hai |
+| `get_absolute_url()` | URL return karta hai          |
+| `clean()`            | Validation                    |
+| `full_clean()`       | Full validation               |
+
+
+
+___________________________________________________________
+
+Implicit Objects (JSP me)
+
+| Object        | Work             |
+| ------------- | ---------------- |
+| `request`     | Client request   |
+| `response`    | Server response  |
+| `session`     | User session     |
+| `application` | Application data |
+| `out`         | Output print     |
+| `config`      | Servlet config   |
+| `pageContext` | Page context     |
+
+
+
